@@ -24,7 +24,6 @@ To test with the `https`, follow the following steps:
 - Start the local development server with HTTPS enabled:
   - `$ HTTPS=true SSL_CERT_FILE=localhost.pem SSL_KEY_FILE=localhost-key.pem yarn start`
 
-
 #### Testing on your Virtual Machine
 
 If you're doing development on a VM there are a few steps to take to test your changes:
@@ -56,7 +55,7 @@ _Text and Images_
 - Most page data is stored in `static/data/<page-name>`
   - It is set up so that you can use markdown in the strings for much of the content.
     - _If the markdown syntax renders, it needs to be passed into the `Markdown` component (in `components/utilities/`)_
-- files like `static/data/globa.ts`, `static/data/testimonials.ts`, and `static/data/meetings.ts` are meant to make it easier for people with limited coding experience to be able to quickly update specific and regularly changing content.
+- files like `static/data/global.ts`, `static/data/testimonials.ts`, and `static/data/meetings.ts` are meant to make it easier for people with limited coding experience to be able to quickly update specific and regularly changing content.
   - **note**: the `papaparse` library has been added for switching to `.csv` files in the future.
 
 ### Page Style and Structure
